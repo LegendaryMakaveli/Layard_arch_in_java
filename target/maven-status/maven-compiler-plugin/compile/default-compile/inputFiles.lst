@@ -1,0 +1,11 @@
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/TodoApplication.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/controller/TodoController.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/exception/GlobalExceptionHandler.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/exception/TodoNotFoundException.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/model/Priority.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/model/Todo.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/model/dto/TodoRequest.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/model/dto/TodoResponse.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/repository/TodoRepository.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/service/TodoService.java
+/home/makaveli/Documents/LayardArchInJava/src/main/java/com/todo/app/service/TodoServiceImpl.java
